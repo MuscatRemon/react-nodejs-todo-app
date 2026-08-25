@@ -255,6 +255,10 @@ form button:hover {
   margin-top: 0.5rem;
 }
 
+.todo-updated-at {
+  margin-left: 0.6rem;
+}
+
 .todo-edit-form-wrapper {
   display: flex;
   width: 100%;
